@@ -16,6 +16,10 @@ e **assim** por diante
 * GIT avançado.
 * Usando github de forma profissional.
 
+## Listas ordenadas
+1. Começando com GIT.
+2. Aprendendo sobre branches.
+
 # Colodando imagens
 ![imagem site](nightcore.PNG)
 

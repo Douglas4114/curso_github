@@ -9,3 +9,8 @@ entendendo o qpue é git.
 ### titulo3 <h3>
 #### titulo4 <h4>
 e **assim** por diante
+# Colodando imagens
+![imagem site](nightcore.PNG)
+
+# Colocando links
+[github](https://github.com/Douglas4114)

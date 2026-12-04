@@ -16,6 +16,11 @@ e **assim** por diante
 * GIT avançado.
 * Usando github de forma profissional.
 
+**Usando task lists**
+- [x] site responsivo
+- [] login com facebook
+- [] pagina sobre a empresa
+
 ## Listas ordenadas
 1. Começando com GIT.
     1. O que é o GIT.

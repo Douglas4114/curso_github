@@ -31,3 +31,15 @@ e **assim** por diante
 >Este em um blockquote usado para destacar uma area
 >
 >segundo blockquote
+
+**Comando para rodar o projeto:**
+
+```
+npm start
+```
+**Exemplo de uso do script:**
+```js
+function showName(name){
+    return 'Bem vindo:' + name;
+}
+```

@@ -9,6 +9,13 @@ entendendo o qpue é git.
 ### titulo3 <h3>
 #### titulo4 <h4>
 e **assim** por diante
+
+## Listas
+* Começando com GIT.
+* Aprendendo sobre branches.
+* GIT avançado.
+* Usando github de forma profissional.
+
 # Colodando imagens
 ![imagem site](nightcore.PNG)
 

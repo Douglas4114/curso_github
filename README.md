@@ -18,8 +18,8 @@ e **assim** por diante
 
 ## Listas ordenadas
 1. Começando com GIT.
-        1. O que é o GIT.
-        2. sobre os items.
+    1. O que é o GIT.
+    2. sobre os items.
 2. Aprendendo sobre branches.
 
 # Colodando imagens

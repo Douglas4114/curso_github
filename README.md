@@ -48,3 +48,9 @@ function showName(name){
     return 'Bem vindo:' + name;
 }
 ```
+
+# tabelas
+Propriedade | Descrição
+------------|----------
+name| para informar o nome do usuario
+size| para definir o tamanho do campo
